@@ -1,3 +1,10 @@
+It's a basic react application which changes the background of the card 
+on clicking any of the buttons given with its respective color.
+
+
+#bg-changer
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
